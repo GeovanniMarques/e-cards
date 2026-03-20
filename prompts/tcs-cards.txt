@@ -1,0 +1,29 @@
+[ação]
+Create a script to create a table in MySQL.
+
+[contexto]
+- The first table is a table to save a Pokemon tcg cards;
+- The second table is a to save collections set;
+
+Connect two tables with foreign key.
+
+[informações]
+Fisrt table: tbl_cards
+- id
+- hp
+- name
+- type
+- stage 
+- info 
+- attack
+- dammage
+- weak
+- resistence
+- retreat
+- cardNumberInCollection
+
+Second table: tbl_collections
+- id
+- collectionSetName
+- release Date
+- totalCardsInCollection
